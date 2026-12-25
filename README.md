@@ -1,13 +1,30 @@
 # ticket-trends
 
-I worked in SaaS product support for two years. These are three questions I think every support
-team should be able to answer from its own ticket export:
+A Python and SQL tool that turns a list of support tickets into three answers a support team can act on.
 
-1. What do people keep asking about? Those topics need a help article.
-2. How much longer does an escalated ticket take?
-3. Which open tickets are oldest?
+## Contents
 
-Python loads the CSV into SQLite, and each answer is a plain SQL file in `queries/`.
+- [The problem](#the-problem)
+- [How it works](#how-it-works)
+- [Run it](#run-it)
+- [Limits](#limits)
+- [Tests](#tests)
+
+## The problem
+
+I worked in SaaS product support for two years. I think every support team should be able to answer these from its own ticket export:
+
+| Question | Why it matters |
+|---|---|
+| What do people keep asking about? | Those topics need a help article |
+| How much longer does an escalated ticket take? | It shows what passing a ticket on costs |
+| Which open tickets are oldest? | Those customers have waited longest |
+
+## How it works
+
+1. Python loads the ticket file (CSV) into a small SQLite database.
+2. Each question is answered by a plain SQL file in `queries/`.
+3. The answers are printed as tables.
 
 ## Run it
 
