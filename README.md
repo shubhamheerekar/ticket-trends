@@ -2,6 +2,10 @@
 
 A Python and SQL tool that turns a list of support tickets into three answers a support team can act on.
 
+**[Try it in your browser](https://shubhamheerekar.github.io/demo.html#ticket-trends)**
+
+![Output from the sample data](docs/output.png)
+
 ## Contents
 
 - [The problem](#the-problem)
